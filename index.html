@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beauminy · Albatros — Chronographe golf en titane</title>
+  <meta name="description" content="L'Albatros par Beauminy. Chronographe golf en titane, 70 g, 5000 G de résistance. Trois ans de R&D. Maison horlogère suisse." />
+  <link rel="icon" href="assets/logo-green.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Beauminy, retour en haut">
+        <img src="assets/logo-green.png" class="nav__brand-logo" alt="" aria-hidden="true" />
+        <span class="nav__brand-word">BEAUMINY</span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#albatros">L'Albatros</a>
+        <a href="#comment">Comment ça marche</a>
+        <a href="#maison">La maison</a>
+        <a href="#contact">Rendez-vous</a>
+      </nav>
+      <a href="#contact" class="nav__cta">Prendre rendez-vous</a>
+      <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="albatros">
+      <img src="assets/logo-green.png" class="hero__watermark" alt="" aria-hidden="true" />
+      <div class="hero__grid container">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Référence 01 — Chronographe golf</p>
+          <h1 class="display hero__title">Albatros<span class="hero__title-dot">.</span></h1>
+          <p class="hero__lede">La première montre suisse pensée pour être portée <em>pendant</em> le jeu.</p>
+          <div class="hero__actions">
+            <a href="#comment" class="btn btn--primary">Comment ça marche</a>
+            <a href="#contact" class="btn btn--ghost">Prendre rendez-vous <span aria-hidden="true">→</span></a>
+          </div>
+          <dl class="hero__kv">
+            <div><dt>Matière</dt><dd>Titane</dd></div>
+            <div><dt>Poids</dt><dd>70 g</dd></div>
+            <div><dt>Choc</dt><dd>5000 G</dd></div>
+          </dl>
+        </div>
+        <figure class="hero__figure reveal" data-reveal-delay="120">
+          <div class="hero__figure-inner" data-parallax="0.08">
+            <img src="assets/albatros.png" alt="Beauminy Albatros, chronographe golf en titane." loading="eager" />
+          </div>
+          <figcaption class="hero__figcap">Albatros · Édition Carnoustie · Cuir veau épi vert</figcaption>
+        </figure>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>SCROLL</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- CHIFFRES CLÉS -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num display" data-count-to="70"><em class="stat__suffix">g</em></span>
+          <span class="stat__label">Titane au poignet</span>
+        </div>
+        <div class="stat reveal" data-reveal-delay="80">
+          <span class="stat__num display" data-count-to="5000"><em class="stat__suffix">G</em></span>
+          <span class="stat__label">Résistance au choc</span>
+        </div>
+        <div class="stat reveal" data-reveal-delay="160">
+          <span class="stat__num display" data-count-to="3"><em class="stat__suffix">ans</em></span>
+          <span class="stat__label">Recherche &amp; développement</span>
+        </div>
+        <div class="stat reveal" data-reveal-delay="240">
+          <span class="stat__num display" data-count-to="1"><em class="stat__suffix">atelier</em></span>
+          <span class="stat__label">Genève, Suisse</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMENT ÇA MARCHE — diagramme annoté -->
+    <section class="diagram" id="comment">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">Un trou, une montre</p>
+          <h2 class="display section-head__title">Lisez votre trou<br/><em>d'un seul regard.</em></h2>
+          <p class="section-head__lede">Trois zones. Aucune distraction. Vous la réglez sur le tee, elle vous accompagne jusqu'au green.</p>
+        </header>
+
+        <div class="diagram__grid reveal" data-reveal-delay="120">
+
+          <aside class="cc cc--left">
+            <span class="cc__num">01</span>
+            <h3>Le par du trou</h3>
+            <p>Réglé sur le tee. <em>3, 4 ou 5</em>.</p>
+            <small>Sous-cadran gauche</small>
+          </aside>
+
+          <div class="diagram__frame">
+            <img src="assets/albatros.png" class="diagram__img" alt="Cadran de l'Albatros avec les trois zones de lecture du score." />
+            <span class="dot dot--01" style="--x:26%; --y:50%;" aria-hidden="true"></span>
+            <span class="dot dot--02" style="--x:74%; --y:50%;" aria-hidden="true"></span>
+            <span class="dot dot--03" style="--x:50%; --y:80%;" aria-hidden="true"></span>
+          </div>
+
+          <aside class="cc cc--right">
+            <span class="cc__num">02</span>
+            <h3>Votre score</h3>
+            <p>Un poussoir, un coup. Incrémentation mécanique.</p>
+            <small>Sous-cadran droit</small>
+          </aside>
+
+          <aside class="cc cc--bottom">
+            <span class="cc__num">03</span>
+            <h3>Le verdict</h3>
+            <p><strong>Eagle · Birdie · Par · Bogey · Double</strong>.</p>
+            <small>Guichet bas · reset au trou suivant</small>
+          </aside>
+
+        </div>
+
+        <div class="diagram__steps">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <h4>Sur le tee</h4>
+            <p>Vous tournez la couronne, vous affichez le par du trou. Prêt.</p>
+          </article>
+          <article class="step reveal" data-reveal-delay="100">
+            <span class="step__num">02</span>
+            <h4>À chaque coup</h4>
+            <p>Un clic du poussoir, le compteur avance. Pas de téléphone, pas de carnet.</p>
+          </article>
+          <article class="step reveal" data-reveal-delay="200">
+            <span class="step__num">03</span>
+            <h4>Au drapeau</h4>
+            <p>Le guichet annonce le résultat. Vous repartez, remise à zéro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTE -->
+    <section class="manifeste" id="manifeste">
+      <div class="container manifeste__grid">
+        <aside class="manifeste__side reveal">
+          <p class="eyebrow eyebrow--dark">Manifeste</p>
+          <p class="manifeste__sign">— Le fondateur,<br/>ingénieur horloger</p>
+        </aside>
+        <blockquote class="manifeste__quote reveal" data-reveal-delay="120">
+          <p>
+            <span class="manifeste__drop">L</span>'Albatros n'est pas née d'un brief marketing.
+            Elle est née d'un swing raté, d'un bracelet qui gêne, d'une montre qu'on retire avant chaque parcours.
+          </p>
+          <p>
+            Trois années à reprendre chaque cote, chaque arête, chaque gramme — à convoquer le titane, la cage anti-choc et la complication golf la plus lisible jamais dessinée, et à refuser encore et toujours la pièce qu'on ôte pour jouer.
+          </p>
+          <p class="manifeste__punch">Aujourd'hui, on ne la retire plus.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- PENSÉE POUR JOUER -->
+    <section class="pitch">
+      <img src="assets/logo-cream.png" class="pitch__rosette" alt="" aria-hidden="true" />
+      <div class="container pitch__inner reveal">
+        <p class="eyebrow eyebrow--light">Pensée pour jouer</p>
+        <p class="pitch__line display">
+          Une montre de luxe<br/>
+          qu'on garde au poignet<br/>
+          <span class="pitch__italic">sur</span> le parcours.
+        </p>
+        <p class="pitch__sub">Pas avant. Pas après. Pendant.</p>
+      </div>
+    </section>
+
+    <!-- MAISON -->
+    <section class="maison" id="maison">
+      <img src="assets/logo-green.png" class="maison__rosette" alt="" aria-hidden="true" />
+      <div class="container maison__grid">
+        <div class="maison__head reveal">
+          <p class="eyebrow">La Maison</p>
+          <h2 class="display section-head__title">Beauminy, <em>Genève</em>.</h2>
+          <p class="maison__rule" aria-hidden="true"></p>
+          <p class="eyebrow eyebrow--dark">Maison horlogère — Suisse</p>
+        </div>
+        <div class="maison__cols">
+          <p class="reveal">On ne fait qu'une montre ici. Mais on la fait entièrement — boîtier, cadran, mouvement, bracelet. Tout sort du même atelier, souvent des mêmes mains.</p>
+          <p class="reveal" data-reveal-delay="100">Rien n'est acheté tout fait. Rien n'est sous-traité par facilité. C'est long, c'est têtu. On ne sait pas faire autrement.</p>
+          <p class="reveal" data-reveal-delay="200">Chaque Albatros commandée arrive quatre mois plus tard. On n'accélère pas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECS -->
+    <section class="specs">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">Référence 01</p>
+            <h2 class="display section-head__title">Spécifications.</h2>
+          </div>
+          <p class="section-head__lede">Fiche technique complète de l'Albatros. Édition Carnoustie sur cuir veau épi vert.</p>
+        </header>
+
+        <dl class="specs__table reveal">
+          <div><dt>Mouvement</dt><dd>Chronographe mécanique, calibre manufacture BC-18</dd></div>
+          <div><dt>Complication</dt><dd>Compteur PAR · score · guichet verdict</dd></div>
+          <div><dt>Réserve de marche</dt><dd>72 heures</dd></div>
+          <div><dt>Fréquence</dt><dd>28 800 alt/h (4 Hz)</dd></div>
+          <div><dt>Boîtier</dt><dd>Titane grade 5, satiné main · 41 × 10,8 mm</dd></div>
+          <div><dt>Poids</dt><dd>70 g</dd></div>
+          <div><dt>Résistance au choc</dt><dd>5000 G (ISO 1413 ×3)</dd></div>
+          <div><dt>Étanchéité</dt><dd>100 m</dd></div>
+          <div><dt>Verre</dt><dd>Saphir bombé 2 mm, anti-reflet double face</dd></div>
+          <div><dt>Bracelet</dt><dd>Cuir veau épi vert, boucle titane</dd></div>
+          <div><dt>Série</dt><dd>48 pièces par année</dd></div>
+          <div><dt>Prix</dt><dd>Sur rendez-vous</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__text reveal">
+          <p class="eyebrow eyebrow--light">Rendez-vous</p>
+          <h2 class="display contact__title">Rencontrer<br/>l'Albatros.</h2>
+          <p class="contact__lede">Uniquement en atelier, à Genève. Nous vous recontactons sous 48 heures.</p>
+          <ul class="contact__meta">
+            <li><span>Atelier</span> Rue du Rhône 114, Genève</li>
+            <li><span>Téléphone</span> +41 22 000 00 00</li>
+            <li><span>Email</span> atelier@beauminy.ch</li>
+          </ul>
+        </div>
+        <form class="contact__form reveal" data-reveal-delay="120" id="contact-form" novalidate>
+          <label class="field">
+            <span class="field__label">Nom complet</span>
+            <input type="text" name="nom" required autocomplete="name" />
+          </label>
+          <label class="field">
+            <span class="field__label">Adresse email</span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label class="field">
+            <span class="field__label">Message</span>
+            <textarea name="message" rows="4" placeholder="Parcours favori, taille de poignet, mot libre…"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Demander un rendez-vous</button>
+          <p class="contact__note" id="contact-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo-cream.png" class="footer__logo" alt="" aria-hidden="true" />
+        <span class="nav__brand-word">BEAUMINY</span>
+        <p class="footer__baseline">Maison horlogère suisse · Genève</p>
+      </div>
+      <nav class="footer__cols" aria-label="Pied de page">
+        <div>
+          <p class="eyebrow eyebrow--dark">Maison</p>
+          <a href="#maison">L'atelier</a>
+          <a href="#manifeste">Manifeste</a>
+          <a href="#contact">Rendez-vous</a>
+        </div>
+        <div>
+          <p class="eyebrow eyebrow--dark">Collection</p>
+          <a href="#albatros">Albatros Carnoustie</a>
+          <a href="#comment">Comment ça marche</a>
+        </div>
+        <div>
+          <p class="eyebrow eyebrow--dark">Suivre</p>
+          <a href="#" rel="noopener">Instagram</a>
+          <a href="#" rel="noopener">Journal</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__base">
+      <span>© 2026 Beauminy SA</span>
+      <span>Conçu, dessiné et assemblé en Suisse</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
